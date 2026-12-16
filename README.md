@@ -1,9 +1,6 @@
 # BT 10 - Spring Boot 4.1.1 + Spring Security 7 + Nimbus JOSE + JWT
 
 ## Nội dung thực hiện
-- **Nền tảng chức năng & UI từ `BT_SpringSecurity_7`**:
-  - Spring Boot 4.1.1 + Spring Security 7 + MapStruct 1.6.3 + Thymeleaf Layout Dialect + Bootstrap 5.3.3.
-  - Xác thực form web (`SecurityFilterChain`, `DaoAuthenticationProvider`, `BCryptPasswordEncoder` hỗ trợ nâng cấp hash cũ), Remember-Me token cookie, OTP Gmail (đăng ký, quên mật khẩu, đổi email), Cloudinary upload, CRUD `Product`, `Category`, `User`, `Video`, `Dashboard`, `Profile`.
 - **Bài tập 10 - JWT với thư viện Nimbus JOSE + JWT (`com.nimbusds:nimbus-jose-jwt:10.0.1`)**:
   - Thay thế JJWT bằng **Nimbus JOSE + JWT** (`OctetSequenceKey`, `JWSHeader`, `JWSAlgorithm.HS256`, `JWTClaimsSet`, `SignedJWT`, `MACSigner`, `MACVerifier`) trong `JwtService`.
   - Filter `JwtAuthenticationFilter` xác thực `Authorization: Bearer <token>` cho các API stateless (`/auth/**`, `/users/me`, `/users/`, `/api/**`), giữ nguyên session-based Web UI ở filter chain thứ hai.
